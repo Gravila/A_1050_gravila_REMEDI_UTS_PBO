@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "A_1050_gravila_REMEDI_UTS_PBO", "A_1050_gravila_REMEDI_UTS_PBO\A_1050_gravila_REMEDI_UTS_PBO.csproj", "{8689F97E-B261-442C-92EE-C8B7CC21B78A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8689F97E-B261-442C-92EE-C8B7CC21B78A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8689F97E-B261-442C-92EE-C8B7CC21B78A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8689F97E-B261-442C-92EE-C8B7CC21B78A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8689F97E-B261-442C-92EE-C8B7CC21B78A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8A42B7F-EFD7-4930-9886-0961D645A73E}
+	EndGlobalSection
+EndGlobal
